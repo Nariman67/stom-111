@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Стоматология 111, Каспийск</title>
+<meta name="description" content="Стоматология 111 в Каспийске. Взрослым и детям. Каждый день с 9:00 до 18:00. Запись онлайн.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#05211a">
+<meta property="og:title" content="Стоматология 111, Каспийск">
+<meta property="og:description" content="Даже Щелкунчик лечит зубы у нас">
+<meta property="og:image" content="https://nariman67.github.io/stom-111/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://nariman67.github.io/stom-111/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 56'%3E%3Cpath fill='%23f6ebdd' d='M24 7C18 2 4 2 4 17c0 9 4 12 6 20 1 7 2 16 6 16 5 0 3-15 8-15s3 15 8 15c4 0 5-9 6-16 2-8 6-11 6-20C44 2 30 2 24 7Z'/%3E%3C/svg%3E">
+<link rel="preload" href="font/playfair-i-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/playfair-i-lat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="back" aria-hidden="true"><i class="beam l"></i><i class="beam r"></i></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="curtain" aria-hidden="true"></canvas>
+
+<header class="head">
+  <nav class="side left" aria-label="Разделы"><a href="#works">До и после</a><a href="#services">Услуги</a><a href="#doctors">Врачи</a></nav>
+  <a class="logo" href="#top" aria-label="Стоматология 111, наверх">
+    <svg viewBox="0 0 48 56" aria-hidden="true"><path d="M24 7C18 2 4 2 4 17c0 9 4 12 6 20 1 7 2 16 6 16 5 0 3-15 8-15s3 15 8 15c4 0 5-9 6-16 2-8 6-11 6-20C44 2 30 2 24 7Z"/><text x="23" y="27">111</text></svg>
+  </a>
+  <nav class="side right" aria-label="Разделы"><a href="#reviews">Отзывы</a><a href="#place">Адрес</a><a href="#book">Запись</a></nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="Стоматология 111">
+    <div class="scene" id="scene" aria-hidden="true">
+      <span class="one a">1</span>
+      <div class="doll" id="doll">
+        <img class="body" src="img/nut.webp" width="900" height="1240" alt="">
+        <svg class="mouth" viewBox="0 0 300 130" id="mouth"></svg>
+        <img class="jaw" src="img/nut-jaw.webp" alt="">
+      </div>
+      <span class="one b">1</span>
+      <i class="floor"></i>
+    </div>
+    <div class="hero-text">
+      <h1>Даже Щелкунчик лечит зубы у нас</h1>
+      <p>Стоматология 111 в Каспийске. Взрослым и детям.</p>
+      <div class="cta"><a class="btn" href="#book">Записаться</a></div>
+      <p class="ny" id="ny" hidden></p>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <img class="garland" src="img/garland.webp" srcset="img/garland-s.webp 1000w, img/garland.webp 1792w" sizes="100vw" width="1792" height="623" alt="">
+    <h2>До и после</h2>
+    <p class="lead">Потяните за кольцо</p>
+    <div class="ba" id="ba">
+      <img class="after" alt="" draggable="false">
+      <div class="cut"><img class="before" alt="" draggable="false"></div>
+      <b class="tag t1">до</b><b class="tag t2">после</b>
+      <i class="line" aria-hidden="true"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="27"/><path d="M24 22l-8 8 8 8M36 22l8 8-8 8"/></svg></i>
+      <input type="range" min="0" max="100" value="50" step="0.1" id="baRange" aria-label="Сравнить до и после">
+    </div>
+    <p class="cap" id="baCap" aria-live="polite"></p>
+    <div class="thumbs" id="baThumbs" role="group" aria-label="Работы"></div>
+    <p class="fine">Настоящие работы клиники. Результат у каждого свой.</p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Услуги и цены</h2>
+    <div class="tabs" id="svTabs" role="group" aria-label="Услуги"></div>
+    <div class="box">
+      <button class="arr prev" id="svPrev" aria-label="Предыдущая услуга"><svg viewBox="0 0 40 40"><path d="M25 8L13 20l12 12"/></svg></button>
+      <div class="niche" id="niche">
+        <img id="svImg" alt="" width="1024" height="1024">
+        <i class="cur cl"></i><i class="cur cr"></i>
+      </div>
+      <button class="arr next" id="svNext" aria-label="Следующая услуга"><svg viewBox="0 0 40 40"><path d="M15 8l12 12-12 12"/></svg></button>
+    </div>
+    <div class="price" id="svBody" aria-live="polite"></div>
+  </section>
+
+  <section class="doctors" id="doctors">
+    <h2>Врачи</h2>
+    <p class="lead">Нажмите на врача</p>
+    <div class="cast" id="cast"></div>
+    <p class="fine">Пока вместо портретов куклы. Поставим фото врачей.</p>
+  </section>
+
+  <section class="clinic" id="clinic">
+    <h2>Клиника</h2>
+    <div class="photos">
+      <img src="img/rabota2-900.webp" srcset="img/rabota2-480.webp 480w, img/rabota2-900.webp 900w" sizes="(max-width:760px) 46vw, 260px" width="960" height="1100" alt="Врач клиники у кресла" loading="lazy">
+      <img class="big" src="img/kabinet-1400.webp" srcset="img/kabinet-700.webp 700w, img/kabinet-1400.webp 1400w" sizes="(max-width:760px) 94vw, 560px" width="2100" height="1080" alt="Кабинет" loading="lazy">
+      <img src="img/rabota1-900.webp" srcset="img/rabota1-480.webp 480w, img/rabota1-900.webp 900w" sizes="(max-width:760px) 46vw, 260px" width="960" height="1100" alt="Врач за работой" loading="lazy">
+      <img src="img/kabinet2-900.webp" srcset="img/kabinet2-480.webp 480w, img/kabinet2-900.webp 900w" sizes="(max-width:760px) 46vw, 260px" width="960" height="1100" alt="Второй кабинет" loading="lazy">
+      <img class="big" src="img/fasad-1200.webp" srcset="img/fasad-600.webp 600w, img/fasad-1200.webp 1200w" sizes="(max-width:760px) 94vw, 560px" width="1220" height="690" alt="Вход в клинику" loading="lazy">
+      <img src="img/zal-900.webp" srcset="img/zal-480.webp 480w, img/zal-900.webp 900w" sizes="(max-width:760px) 46vw, 260px" width="960" height="1100" alt="Холл" loading="lazy">
+    </div>
+    <p class="cap">Детский кабинет, парковка, пандус и Wi-Fi</p>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <img class="tree" src="img/tree.webp" width="600" height="1091" alt="" loading="lazy"><img class="tree r" src="img/tree.webp" width="600" height="1091" alt="" loading="lazy">
+    <h2>Отзывы</h2>
+    <div class="quote" id="quote" aria-live="polite"></div>
+    <div class="dots" id="rvDots" role="group" aria-label="Отзывы"></div>
+    <div class="marks">
+      <a href="https://yandex.ru/maps/org/stomatologiya_111/112766296864/reviews/" target="_blank" rel="noopener"><b>4,9</b>Яндекс Карты</a>
+      <a href="https://2gis.ru/kaspiysk/firm/70000001081887082/tab/reviews" target="_blank" rel="noopener"><b>4,6</b>2ГИС</a>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <img class="garland" src="img/garland.webp" srcset="img/garland-s.webp 1000w, img/garland.webp 1792w" sizes="100vw" width="1792" height="623" alt="">
+    <h2>Ваш билет к врачу</h2>
+    <div class="ticket-wrap" id="ticketWrap">
+      <form class="ticket" id="form" novalidate>
+        <fieldset><legend>Что нужно</legend><div class="chips" id="fService"></div></fieldset>
+        <fieldset><legend>К кому</legend><div class="chips" id="fDoctor"></div></fieldset>
+        <fieldset><legend>Когда</legend><div class="chips days" id="fDay"></div><div class="chips" id="fTime"></div></fieldset>
+        <div class="fields">
+          <label>Имя<input name="name" autocomplete="name" maxlength="60"></label>
+          <label>Телефон<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7" maxlength="18"></label>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree"><i></i><span>Согласен на обработку данных для записи</span></label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn dark" type="submit">Записаться</button>
+      </form>
+      <div class="stub" aria-hidden="true"><span>111</span></div>
+    </div>
+    <div class="done" id="done" hidden tabindex="-1"></div>
+  </section>
+
+  <section class="place" id="place">
+    <img class="tree" src="img/tree.webp" width="600" height="1091" alt="" loading="lazy"><img class="tree r" src="img/tree.webp" width="600" height="1091" alt="" loading="lazy">
+    <h2>Адрес</h2>
+    <p class="addr">Каспийск, улица Амет-хан Султана, 1</p>
+    <p class="hours">Каждый день с 9:00 до 18:00</p>
+    <a class="tel" href="tel:+79882919162">+7 988 291-91-62</a>
+    <div class="cta">
+      <a class="btn line" href="https://yandex.ru/maps/org/stomatologiya_111/112766296864/" target="_blank" rel="noopener">Маршрут</a>
+      <a class="btn line" href="https://wa.me/79882919162" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    <p class="warn">Имеются противопоказания. Нужна консультация специалиста.</p>
+    <p>Демо-сайт. Куклы и предметы нарисованы, фото работ и клиники настоящие. Номер лицензии добавим перед запуском.</p>
+  </footer>
+</main>
+
+<div class="bar"><a href="tel:+79882919162">Позвонить</a><a href="#book">Записаться</a></div>
+
+<dialog id="dlg" aria-labelledby="dlgName"><div class="dlg-in" id="dlgIn"></div></dialog>
+
+<script src="curtain.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
